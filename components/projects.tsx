@@ -10,6 +10,33 @@ import Link from "next/link"
 export default function Projects() {
   const projects = [
     {
+      title: "Won Snowflake x Anthropic Hackathon: RecallOps - Evidence-Cited FDA Recall Agent",
+      description:
+        "Agents read dense FDA recall notices and extract structured facts with quoted evidence (no claim without a citation), Snowflake finds every affected record, a human approves each action in a Next.js review UI, and every step is audit-logged. Tested on 1,999 real FDA notices, not a hand-picked demo set.",
+      technologies: ["Anthropic Claude", "Snowflake", "Next.js", "TypeScript", "Agents", "Evidence Extraction", "Human-in-the-Loop", "Audit Logging"],
+      link: "https://github.com/Kush614/recallops",
+      github: "https://github.com/Kush614/recallops",
+      image: "/placeholder.jpg",
+    },
+    {
+      title: "Won 1st Place at Meta Muse: LAZARUS Studio - Autonomous Business Agents (built on SubQ & Fetch.ai)",
+      description:
+        "One sentence becomes a paid AI business agent: a uAgent on Agentverse with its own wallet, discoverable via the Almanac and ASI:One, that delivers SHA-256-verified files, gets paid on-chain in FET, and trades with other agents. Core rule: never fake proof. 34 businesses, 110 tests. Also won Best Use of Fetch.ai.",
+      technologies: ["SubQ", "Fetch.ai uAgents", "Agentverse", "ASI:One", "FET Payments", "Python", "Multi-Agent"],
+      link: "https://github.com/Kush614/Lazarus",
+      github: "https://github.com/Kush614/Lazarus",
+      image: "/placeholder.jpg",
+    },
+    {
+      title: "Favr - AI Favor-Tracking iPhone App (Draki Pink Hackathon)",
+      description:
+        "A native iPhone app that remembers favors between friends: log by voice or receipt photo (OpenAI), price favors from live local data (Context.dev), draw IOU cards (Runware), and let a browser agent (Boat) find a thank-you gift that stops before checkout. 7 Supabase Edge Functions keep every key server-side, row-level security protects each group, Realtime syncs every phone, and every service has a fallback.",
+      technologies: ["Expo", "React Native", "TypeScript", "Supabase", "PostgreSQL", "Realtime", "OpenAI", "Context.dev", "Runware", "Boat"],
+      link: "https://github.com/Kush614/favr",
+      github: "https://github.com/Kush614/favr",
+      image: "/placeholder.jpg",
+    },
+    {
       title: "Won JetBrains x OpenAI Codex IDE Hackathon: Mesh Code - Real-Time Context Mesh for AI Agents",
       description:
         "Built a real-time context mesh for AI coding agents -- an MCP server that shares context across sessions, users, agents, and providers. One mesh, many minds: Codex in your IDE, Claude in another window, a teammate in a different city, all reading and writing into the same live context graph. MCP is the agent-facing surface (provider-agnostic), Supabase is the source of truth and pub/sub fabric (Postgres + Realtime websockets), Bkey handles scoped auth and per-mesh API keys, Vercel hosts the control plane, and JetBrains puts the mesh where the code lives. A write in your Codex session lands in your teammate's Claude session before either finishes typing. Published on npm.",

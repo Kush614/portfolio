@@ -17,6 +17,78 @@ export default function Achievements() {
       featured: true,
     },
     {
+      title: "Won Snowflake x Anthropic Hackathon: RecallOps",
+      description:
+        "Built RecallOps, an agent that reads dense FDA recall notices and extracts structured facts with quoted evidence (no claim without a citation), finds every affected record in Snowflake, waits for human approval, and audit-logs every action. Tested on 1,999 real FDA notices.",
+      date: "2026",
+      link: "https://github.com/Kush614/recallops",
+      featured: true,
+    },
+    {
+      title: "Won 1st Place & Best Use of Fetch.ai at Meta Muse (AI Engineer Code Summit): LAZARUS Studio",
+      description:
+        "Built LAZARUS Studio on SubQ and Fetch.ai: one sentence becomes a paid AI business agent on Agentverse with its own wallet, which delivers SHA-256-verified files, gets paid on-chain, and trades with other agents (34 businesses, 110 tests).",
+      date: "2026",
+      link: "https://github.com/Kush614/Lazarus",
+      featured: true,
+    },
+    {
+      title: "Won 1st Place (Solo) at Stanford x XTrace Hackathon: Throughline",
+      description:
+        "Won 1st place solo at the Stanford x XTrace hackathon with Throughline.",
+      date: "2026",
+      link: "https://github.com/Kush614",
+      featured: true,
+    },
+    {
+      title: "Won 1st Place (Solo) at Eazo Hackathon: SnapHub",
+      description:
+        "Won 1st place solo at the Eazo hackathon with SnapHub.",
+      date: "2026",
+      link: "https://github.com/Kush614",
+      featured: true,
+    },
+    {
+      title: "Won UC Berkeley Hackathon: ImpactLens",
+      description:
+        "Won at UC Berkeley with ImpactLens.",
+      date: "2026",
+      link: "https://github.com/Kush614",
+      featured: true,
+    },
+    {
+      title: "Won Scalekit x Apify Hackathon: Right Hand AI",
+      description:
+        "Won the Scalekit x Apify hackathon with Right Hand AI.",
+      date: "2026",
+      link: "https://github.com/Kush614",
+      featured: true,
+    },
+    {
+      title: "Won Hackathon at GitHub HQ: Qodo",
+      description:
+        "Won at GitHub HQ with a project built on Qodo.",
+      date: "2026",
+      link: "https://github.com/Kush614",
+      featured: false,
+    },
+    {
+      title: "Won Best Akamai + Magnific (Solo): Ad-in-a-Box",
+      description:
+        "Won Best Akamai + Magnific solo with Ad-in-a-Box.",
+      date: "2026",
+      link: "https://github.com/Kush614",
+      featured: false,
+    },
+    {
+      title: "3rd Place at Haunted Hacks at Y Combinator: Issekaied - The Dead Remember",
+      description:
+        "A multiplayer browser game with stateful AI agents that remember players, built in one day and played live by real users.",
+      date: "2026",
+      link: "https://github.com/Kush614",
+      featured: false,
+    },
+    {
       title: "Won Best Use of Ghost DB (TigerData) at Ship to Prod - Agentic Engineering Hackathon at AWS Loft",
       description:
         "Won Best Use of Ghost DB of TigerData at the Ship to Prod - Agentic Engineering Hackathon at AWS Loft for building Verity Oracle -- the verifiability layer prediction markets deserve. A five-agent tournament that imports market signals, collects evidence via TinyFish web browsing, normalizes with Nexla Express, runs a Resolver to propose verdicts, then runs an adversarial Challenger to contradict before finalization. Ghost stores the warm evidence ledger with citation chains. Publishes machine-verifiable cited.md artifacts with timestamps, confidence scores, challenge history, Chainguard image provenance, and sha256 tamper-evident hashes.",
