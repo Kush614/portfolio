@@ -34,7 +34,7 @@ export default function Hero() {
                 transition={{ duration: 0.5, delay: 0.1 }}
               >
                 Software Engineer specializing in AI/ML, Full-Stack Development, and building intelligent systems with
-                LLMs, RAG pipelines, and modern web technologies.
+                LLMs, RAG pipelines, and modern web technologies. Winner of 22 hackathons in about five months, including 1st at JetBrains x OpenAI Codex, plus Snowflake x Anthropic, Microsoft Azure, Meta Muse, Y Combinator, Redis, Stanford, and UC Berkeley.
               </motion.p>
             </div>
             <motion.div

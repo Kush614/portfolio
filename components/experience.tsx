@@ -9,11 +9,26 @@ import Image from "next/image"
 export default function Experience() {
   const experiences = [
     {
+      company: "XTrace",
+      logo: "/placeholder-logo.svg",
+      position: "AI / Software Engineer",
+      type: "Startup",
+      duration: "Jul 2026 - Oct 2026",
+      location: "San Francisco, California, United States",
+      remote: false,
+      description: [
+        "Built agent context, memory, and evaluation infrastructure end to end in Python, Node, and TypeScript with the founding team at a Stanford-founded, Draper Associates-backed startup.",
+        "Owned evals and observability that catch bad or low-quality agent output before it reaches users, turning every recurring failure into an automated regression check.",
+        "Prototyped, evaluated, and shipped features fast; tried new models as they released, re-ran the evals, and kept or killed changes based on measured quality.",
+      ],
+      skills: ["Python", "TypeScript", "Node.js", "LLM Evals", "Agent Memory", "Context Management", "Observability", "Regression Testing"],
+    },
+    {
       company: "Pyxis Technologies LLC",
       logo: "/images/pyxis-logo.jpeg",
       position: "Software Engineer Intern",
       type: "Internship",
-      duration: "Feb 2026 - Present",
+      duration: "Feb 2026 - Jun 2026",
       location: "Plymouth, Michigan, United States",
       remote: true,
       description: [
