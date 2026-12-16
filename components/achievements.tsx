@@ -9,6 +9,14 @@ import Link from "next/link"
 export default function Achievements() {
   const achievements = [
     {
+      title: "Won 1Password x Grok Bot Santa's Agenthon: Keyring",
+      description:
+        "Built Keyring, a control tower for AI agents: 20 real agents, each with its own read-only 1Password service account scoped to its own vaults. Grok plans the work and only ever sees secret names, never values; Grok Bot runs the factory by chat through an 11-tool MCP server. In chaos mode, prompt-injected agents are refused by 1Password or scrubbed by an egress guard, so secrets leaked stays at 0, and a one-click kill switch revokes an agent's service account and reinstates it with a fresh one.",
+      date: "Dec 2026",
+      link: "https://github.com/Kush614/keyring-agents",
+      featured: true,
+    },
+    {
       title: "Won JetBrains x OpenAI Codex IDE Hackathon at SHACK15 SF",
       description:
         "Won the JetBrains x OpenAI Codex IDE Hackathon at SHACK15 in San Francisco for building Mesh Code -- a real-time context mesh for AI coding agents. An MCP server that shares context across sessions, users, agents, and providers. Codex in your IDE, Claude in another window, a teammate in a different city, all reading and writing into the same live context graph. Uses Supabase Realtime for instant pub/sub, Bkey for scoped auth, and JetBrains plugin integration. Cross-user sync was the hard part -- watching the first cross-user update flow in front of the judges was the run of the weekend. Published on npm as mesh-code-mcp.",
