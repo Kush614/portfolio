@@ -9,6 +9,13 @@ import Link from "next/link"
 export default function Achievements() {
   const achievements = [
     {
+      title: "Top 10 (#7), Durable Intelligence x Anthropic x Microsoft Hackathon: Fiberglass",
+      description:
+        "With Ayush Ojha, built Fiberglass, an agent swarm that ran an orbital solar, compute and shipyard business in a real-physics simulation of the inner solar system. It lost two stations to collisions, rebuilt, and closed 49 contracts, more than any other team. Includes a telemetry ledger, market filters, flight go/no-go gates and a credential-free replay with tests.",
+      date: "Dec 2026",
+      link: "https://github.com/Kush614/Fiberglass",
+    },
+    {
       title: "Won 1Password x Grok Bot Santa's Agenthon: Keyring",
       description:
         "Built Keyring, a control tower for AI agents: 20 real agents, each with its own read-only 1Password service account scoped to its own vaults. Grok plans the work and only ever sees secret names, never values; Grok Bot runs the factory by chat through an 11-tool MCP server. In chaos mode, prompt-injected agents are refused by 1Password or scrubbed by an egress guard, so secrets leaked stays at 0, and a one-click kill switch revokes an agent's service account and reinstates it with a fresh one.",
